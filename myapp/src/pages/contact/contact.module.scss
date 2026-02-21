@@ -1,0 +1,59 @@
+.Contact {
+  display: flex;
+  align-items: center;
+  margin-bottom: 100px;
+  margin-left: 70px;
+  .contact {
+    margin-top: 100px;
+    .phone {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+    .email {
+      margin-top: 30px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+    }
+    h5 {
+      padding: 10px 0;
+      font-size: 18px;
+      font-weight: 100;
+    }
+  }
+  .input {
+    margin-top: 100px;
+    margin-left: 55px;
+    .in {
+      display: flex;
+      gap: 10px;
+    }
+    input {
+      border: none;
+      background-color: rgba(245, 245, 245, 1);
+      width: 220px;
+      height: 40px;
+      margin-bottom: 25px;
+    }
+  }
+  .input2 {
+    input {
+      width: 680px;
+      height: 195px;
+    }
+  }
+  .btn {
+    display: flex;
+    justify-content: end;
+    margin-top: 5px;
+    button {
+      width: 160px;
+      height: 40px;
+      border: none;
+      background-color: rgba(219, 68, 68, 1);
+      color: white;
+      border-radius: 5px;
+    }
+  }
+}

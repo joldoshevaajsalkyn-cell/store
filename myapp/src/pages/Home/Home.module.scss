@@ -1,0 +1,42 @@
+.menu {
+  margin-top: 50px;
+  display: flex;
+}
+.navP {
+  nav {
+    margin-left: 80px;
+    line-height: 2.5;
+  }
+}
+.menuImg {
+  padding-left: 70px;
+}
+.home2 {
+  margin: 50px 0 30px 80px;
+}
+.home {
+  margin: 20px 0 30px 80px;
+  display: flex;
+  gap: 20px;
+  background-color: rgb(249, 246, 246);
+  width: 230px;
+  height: 315px;
+  padding-left: 15px;
+  padding-top: 10px;
+
+  img {
+    width: 200px;
+    height: 200px;
+  }
+  button {
+    width: 200px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: none;
+  }
+  button:hover {
+    cursor: pointer;
+    background-color: gray;
+  }
+}
